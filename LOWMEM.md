@@ -26,7 +26,8 @@ cargo build --release -p victory
 
 ## Use
 
-`Play-lowmem.cmd` and `Play-lowmem-lower-graphics.cmd` in this folder are examples. Set
+`Play-lowmem.cmd`, `Play-lowmem-compatibility.cmd` and `Play-lowmem-lower-graphics.cmd` in this folder are examples;
+`Play-lowmem.cmd` is the default, the set that played best on the test PC; `Play-lowmem-compatibility.cmd` has the memory settings alone. Set
 `VICTORY_GAME_DIR` to the folder with your copy of the title, or edit the path in the file. Every
 switch below is passed as `--set NAME=VALUE`.
 

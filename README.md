@@ -74,8 +74,11 @@ Put the folder of **your** dump in the fourth line. After the first time you
 only need the last two lines, or edit the folder into `Play-lowmem.cmd` and
 double-click it.
 
-- `Play-lowmem.cmd` starts the game with the settings that held up on a 6 GB
-  card with 16 GB of RAM.
+- `Play-lowmem.cmd` is the one to start with: the set that played best on
+  the 6 GB card with 16 GB of RAM (lower graphics, Series S mode, DLSS at its
+  lowest internal size, 2x FSR frame generation, 30 real fps).
+- `Play-lowmem-compatibility.cmd` has the memory settings alone, at the game's
+  normal graphics. Use it if the default gives trouble.
 - `Play-lowmem-lower-graphics.cmd` adds the title's own graphics lowered. That
   part is unproven; read [LOWMEM.md](LOWMEM.md) first.
 - In the game, **F1** opens the settings. The test PC used the Series S
@@ -350,7 +353,8 @@ a list of `--set NAME=VALUE` switches. They look for the title in
 
 | Launcher | What it sets |
 |---|---|
-| `Play-lowmem.cmd` | The switches kept after testing on a 6 GB card with 16 GB of RAM: small-texture packing, the card memory limit, the short shader wait, memory handed back to Windows |
+| `Play-lowmem.cmd` | The default. `Play-lowmem-lower-graphics.cmd` plus the play settings it was used with on the test PC: Series S mode, DLSS at its lowest internal size, 2x FSR frame generation, 30 real fps, fullscreen, more card memory kept for render targets and textures. Start here on a 6 GB card |
+| `Play-lowmem-compatibility.cmd` | The switches kept after testing on a 6 GB card with 16 GB of RAM: small-texture packing, the card memory limit, the short shader wait, memory handed back to Windows |
 | `Play-lowmem-lower-graphics.cmd` | The same, plus the title's own graphics lowered and fifteen of its settings set to their lowest by position. Unproven, and only for build 1.0.2.1 |
 
 To try a switch of your own, add `--set NAME=VALUE` to the last line of a copy

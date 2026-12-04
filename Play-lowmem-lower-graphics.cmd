@@ -1,5 +1,5 @@
 @echo off
-rem Example launcher of the low-memory fork (see LOWMEM.md): Play-lowmem.cmd plus the title's own graphics lowered.
+rem Example launcher of the low-memory fork (see LOWMEM.md): Play-lowmem-compatibility.cmd plus the title's own graphics lowered.
 rem UNPROVEN: the fifteen fields set through VICTORY_GAME_SETTINGS have no known names and no measured gain yet.
 rem They only fit build 1.0.2.1 of the title. Take the VICTORY_GAME_SETTINGS part out if anything looks wrong.
 rem Build first: cargo build --release -p victory
